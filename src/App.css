@@ -1,0 +1,5 @@
+.AppHeader{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:700}
+.controls{display:flex;gap:8px;align-items:center}
+
+.chartWrap{height:420px}
